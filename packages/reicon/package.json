@@ -4,6 +4,6 @@
   "type": "module",
   "description": "Vanilla JS core icon package for Reicon.",
   "scripts": {
-    "build": "node scripts/build.cjs"
+    "build": "node init && node scripts/build.cjs"
   }
 }

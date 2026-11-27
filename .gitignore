@@ -4,10 +4,8 @@ node_modules/
 coverage/
 .DS_Store
 *.log
-.env*
 !.env.example
 .firestore.rules
-.env
 
 # Generated package build outputs (built from data/icon-data.json)
 cdn/*.js
@@ -27,3 +25,4 @@ packages/reicon-astro/src/icons/
 .dev.vars*
 !.dev.vars.example
 .vercel
+config.bat

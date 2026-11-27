@@ -4,7 +4,7 @@
   "type": "module",
   "description": "React Native icon components for Reicon.",
   "scripts": {
-    "build": "node scripts/build.cjs"
+    "build": "node init && node scripts/build.cjs"
   },
   "peerDependencies": {
     "react": ">=16.8.0",

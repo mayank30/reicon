@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Vue icon components for Reicon.",
   "scripts": {
-    "build": "node scripts/build.cjs"
+    "build": "node init && node scripts/build.cjs"
   },
   "peerDependencies": {
     "vue": "^3.0.0"
