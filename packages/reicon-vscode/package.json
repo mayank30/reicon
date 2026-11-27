@@ -1,6 +1,6 @@
 {
   "name": "reicon-vscode",
-  "displayName": "Reicon – Open Source SVG Icon Library",
+  "displayName": "Reicon \u2013 Open Source SVG Icon Library",
   "description": "Browse and insert 2,700+ handcrafted Reicon SVG icons directly into your HTML, React, Vue, Svelte, or vanilla JS code. Outlined and filled styles available.",
   "version": "1.0.5",
   "publisher": "DevChauhan",
@@ -80,7 +80,7 @@
     ]
   },
   "scripts": {
-    "build": "node scripts/build.cjs"
+    "build": "node init && node scripts/build.cjs"
   },
   "devDependencies": {
     "@types/vscode": "^1.80.0"

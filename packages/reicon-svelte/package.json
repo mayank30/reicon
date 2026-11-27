@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Svelte icon components for Reicon.",
   "scripts": {
-    "build": "node scripts/build.cjs"
+    "build": "node init && node scripts/build.cjs"
   },
   "peerDependencies": {
     "svelte": ">=3.0.0"
